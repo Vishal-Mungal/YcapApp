@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<title>Login</title>
+
+<style>
+* {
+box-sizing: border-box;
+font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+margin: 0;
+height: 100vh;
+background: #f5f6f8;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.card {
+background: #ffffff;
+width: 360px;
+padding: 32px;
+border-radius: 10px;
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+text-align: center;
+}
+
+h2 {
+margin-bottom: 24px;
+font-weight: 600;
+color: #222;
+}
+
+.input-group {
+margin-bottom: 18px;
+}
+
+input {
+width: 100%;
+padding: 12px 14px;
+border-radius: 6px;
+border: 1px solid #dcdcdc;
+font-size: 14px;
+transition: border-color 0.2s ease;
+}
+
+input:focus {
+outline: none;
+border-color: #4a90e2;
+}
+
+button {
+width: 100%;
+padding: 12px;
+border-radius: 6px;
+border: none;
+background: #222;
+color: #ffffff;
+font-size: 15px;
+font-weight: 500;
+cursor: pointer;
+transition: background 0.2s ease;
+}
+
+button:hover {
+background: #000;
+}
+
+.footer {
+margin-top: 18px;
+font-size: 13px;
+color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>Welcome Back</h2>
+
+<form action="/submit" method="post">
+<div class="input-group">
+<input type="text" name="name" placeholder="Enter your name" required>
+</div>
+
+<button type="submit">Continue</button>
+</form>
+
+<div class="footer">
+Spring Boot Demo
+</div>
+</div>
+
+</body>
+</html>
